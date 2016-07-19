@@ -1,1 +1,5 @@
-Some stuffs here.
+##What
+Let me be the first to welcome you to the start Salesforce (SFDC) development journey. For some of you and possibly even in your current roles here at Expedia, you might have used Salesforce before. For others, this might be your first time using it. Either way, we're going to be digging in and customizing Salesforce so that you can have a solid understanding of what makes Salesforce tick.
+
+##Why Salesforce?
+You might be asking yourself right now, why Salesforce? In regards to Expedia, over 1 in 4 people use Salesforce everyday. The main instance that me and my team support has over 5k users.  If we're talking about technology in general, Salesforce is the hottest technology out there right now. Because Salesforce is all cloud based, you can focus on the customizations instead of dealing with the hardware.
