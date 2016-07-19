@@ -11,3 +11,6 @@ This class is designed for anyone looking to get their hands into Salesforce dev
 * Give you insight into what makes Salesforce work.
 * Give you the foundation to take the Salesforce 201 Admin Certification.
 * Transition you into the Salesforce 201 class if wanted.
+
+##Next Steps
+1. Complete the [Pre Class Setup Instructions](https://github.com/ChristianLinenko/Salesforce101/wiki/Pre-Class-Setup-Instructions)
