@@ -14,4 +14,4 @@ This class is designed for anyone looking to get their hands into Salesforce dev
 
 ##Next Steps
 1. Complete the [Pre Class Setup Instructions](https://github.com/ChristianLinenko/Salesforce101/wiki/Pre-Class-Setup-Instructions)
-2. Review the [syllabus](https://github.com/ChristianLinenko/Salesforce101/wiki/Syllabus) and get ready to learn about Salesforce development!
+2. Review the [Syllabus](https://github.com/ChristianLinenko/Salesforce101/wiki/Syllabus) and get ready to learn about Salesforce development!
