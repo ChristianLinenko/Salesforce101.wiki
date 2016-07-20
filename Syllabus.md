@@ -11,6 +11,7 @@
 ## Week 1
 ### Intro to Salesforce
 * What is Salesforce?
+* Salesforce Communities
 * Limits
 * Standard and Custom Objects
 
