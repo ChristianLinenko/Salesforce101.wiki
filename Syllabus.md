@@ -13,15 +13,22 @@
 * What is Salesforce?
 * Limits
 * Standard and Custom Objects
-* Security
 
 ## Week 2
-### Workflow
-
+### Security
+* Org Security Options
+* Sharing Models
+* Org Wide Defaults, Role Hierarchy, Manual Sharing, Sharing Rules, Public Groups
 
 ## Week 3
-### Process
-
+### Workflow
+* Creating Workflow Rules
+* Formula Fields
+* Time Based Actions
+* Approval Process
 
 ## Week 4
-#### Flows
+### Tracking
+* Analytics
+* Reports
+* Dashboards
