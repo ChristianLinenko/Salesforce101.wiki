@@ -38,3 +38,4 @@
 ## Additional Learnings aka Out of Scope
 * Reporting
 * Dashboards
+* Approval Processes
