@@ -13,7 +13,6 @@
 * What is Salesforce?
 * Salesforce Communities
 * Limits
-* Standard and Custom Objects
 
 ## Week 2
 ### Security
@@ -22,14 +21,15 @@
 * Org Wide Defaults, Role Hierarchy, Manual Sharing, Sharing Rules, Public Groups
 
 ## Week 3
-### Workflow
+### Customization and Data Maintenance
+* Standard Objects
+* Custom Objects
+* Validation Rules
+* Data Maintenance
+
+## Week 4
+### Automation
 * Creating Workflow Rules
 * Formula Fields
 * Time Based Actions
 * Approval Process
-
-## Week 4
-### Tracking
-* Analytics
-* Reports
-* Dashboards
