@@ -26,10 +26,14 @@
 * Custom Objects
 * Validation Rules
 * Data Maintenance
+* Formula Fields
 
 ## Week 4
 ### Automation
 * Creating Workflow Rules
-* Formula Fields
 * Time Based Actions
 * Approval Process
+
+### Additional Learnings aka Out of Scope
+* Reporting
+* Dashboards
