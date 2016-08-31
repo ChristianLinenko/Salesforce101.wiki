@@ -34,6 +34,6 @@
 * Time Based Actions
 * Approval Process
 
-### Additional Learnings aka Out of Scope
+## Additional Learnings aka Out of Scope
 * Reporting
 * Dashboards
