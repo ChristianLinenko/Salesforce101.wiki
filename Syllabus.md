@@ -25,8 +25,9 @@
 * Standard Objects
 * Custom Objects
 * Validation Rules
-* Data Maintenance
 * Formula Fields
+* Data Maintenance
+
 
 ## Week 4
 ### Automation
