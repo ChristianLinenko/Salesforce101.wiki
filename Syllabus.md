@@ -1,7 +1,7 @@
 ## Logistics
-* Class Schedule: Mondays, 1-2 pm.
-* Dates: Weeks of 9/18 - 10/9
-* Office Hours: Wednesdays, 12 - 1 pm in the HQ Lower Lobby
+* Class Schedule: Mondays, 1-2 pm except week of 10/10, we'll meet Tuesday.
+* Dates: Weeks of 9/18 - 10/17
+* Office Hours: Wednesdays, 12 - 1 pm in the HQ Lower Lobby except week of 10/2 (Dreamforce)
 * Hipchat Room: SFDC 101
 
 ## Week 0
