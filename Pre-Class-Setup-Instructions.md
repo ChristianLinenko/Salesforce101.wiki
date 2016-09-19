@@ -1,1 +1,1 @@
-1. Create a free Salesforce developer org: https://github.com/ChristianLinenko/Salesforce101/blob/master/Docs/0.%20SigningUpForATrainingOrg.pdf
+1. Create a free Salesforce developer org: https://github.com/ChristianLinenko/Salesforce101/blob/master/Week%200/0.%20SigningUpForATrainingOrg.pdf
